@@ -1,7 +1,7 @@
 Se implementó el software Processing como interfaz grafica para visualizar los valores leído por puerto serial de las señales de entrada luego de ser decodificadas.
 
 Se aplicó una señal sinusoidal de 2 Vp-p de amplitud a diferentes frecuencias, para verificar el comportamiento:
-
+![](https://drive.google.com/open?id=1aWH0LWnU4AWTyOy30264K7hCL47cqJON)
 Sinusoide a 4Hz 
 
 Sinusoide a 1028Hz
