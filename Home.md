@@ -12,3 +12,15 @@ El circuito de aislamiento limita la entrada a un voltaje entre 0V y 3V para pro
 
 Para el procesamiento de de la señal recibida por el DEMOQE primero nos enfocamos en encriptar a través de Processor Expert - CodeWarrior la información para poder diferenciar entre valores distintos. Esto lo hicimos usando tres tramas de 8 bits: La primera trama es un encabezado fijo (F1 en hexadecimal), el primer bit de las otras dos tramas es cero, el segundo y tercer bit de la segunda trama contiene los bits de los dos sensores digitales, y los bits restantes se usan para la información del canal analógico.
 En la siguiente etapa, el computador recibe la información a través del puerto serial y esta es decodificada y graficada con Processing.
+
+Antes de transmitir los datos recibidos por el DEMOQE a través del puerto serial al computador, primero se encriptan los datos:
+
+La metodología empleada se basa en enviar 5 bytes, como es consabido cada byte contiene 8 bits. El primer byte es el encabezado, el cual es necesario para distinguir entre recolectas de datos diferentes. Por otro lado, los siguientes dos bytes se usan para la adquisición de dos señales digitales y 1 una señal analógica. Los bytes restantes se usan para una segunda señal analógica canal. Para mostrarlo de una manera menos compleja, se puede apreciar el siguiente esquema:
+
+0xF2 [0][D1][D2][A11][A10][A9][A8][A7]   [0][A6][A5][A4][A3][A2][A1][A0]   [0][D3][D4][B11][B10][B9][B8][B7]   [0][B6][B5][B4][B3][B2][B1][B0] 
+
+D representan canales digitales
+A, B representan canales digitales    [A1]  cada valor entre corchete es un bit
+
+0xF2   (Se utiliza 2 para representar que se van a enviar dos canales analógicos).
+
