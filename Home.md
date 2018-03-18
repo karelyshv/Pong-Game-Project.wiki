@@ -2,7 +2,7 @@ Welcome to the Pong-Game-Project wiki!
 
 El propósito de este proyecto es el de usar un acelerómetro como un simulador del juego Pong. Un juego en el que el jugador controla una paleta de manera vertical u horizontal en la pantalla. La meta es alcanzar un puntaje determinado. El puntaje aumentara a medida que la pelota rebote en la paleta. El jugador pierde si no logra darle a la pelota con la paleta. Este cuenta con tres vidas y tiene la posibilidad de activar características especiales del juego para alcanzar el puntaje meta mas rápido.
 
-Si el usuario le pega con la pelota a un objeto especial tiene la opción de activar dos pelotas simultaneamente en el juego y a medida que logra golpearlas con la paleta el puntaje aumenta mas rápido que si solo hubiera una pelota. También esta la posibilidad de cambiar la velocidad de la pelota o invertir los controles de movimiento de la paleta para poder aumentar la cantidad de puntos que se gana al golpear la pelota.
+Si el usuario le pega con la pelota a un objeto especial tiene la opción de activar dos pelotas simultaneamente en el juego y a medida que logra golpearlas con la paleta, el puntaje aumenta mas rápido que si solo hubiera una pelota. También esta la posibilidad de cambiar la velocidad de la pelota o invertir los controles de movimiento de la paleta para poder aumentar la cantidad de puntos que se gana al golpear la pelota.
 
  Al principio habíamos planteado modelar el movimiento de la mano transmitiendo la señal de aceleración del acelerómetro para después integrarla y obtener como resultado la posición de la mano. Sin embargo, aprendimos que es más fácil controlar la paleta del juego a través del estudio de la variación de los ángulos del acelerómetro con respecto a la posición original. Esto se hace a través de la representación del acelerómetro con un diagrama de cuerpo libre, estudiando cada componente de la aceleración respectiva a cada eje. Los ángulos utilizados con esta técnica son llamados Ángulos de Euler. 
 
@@ -15,7 +15,7 @@ En la siguiente etapa, el computador recibe la información a través del puerto
 
 Antes de transmitir los datos recibidos por el DEMOQE a través del puerto serial al computador, primero se encriptan los datos:
 
-La metodología empleada se basa en enviar 5 bytes, como es consabido cada byte contiene 8 bits. El primer byte es el encabezado, el cual es necesario para distinguir entre recolectas de datos diferentes. Por otro lado, los siguientes dos bytes se usan para la adquisición de dos señales digitales y 1 una señal analógica. Los bytes restantes se usan para una segunda señal analógica canal. Para mostrarlo de una manera menos compleja, se puede apreciar el siguiente esquema:
+La metodología empleada se basa en enviar 5 bytes. Como es consabido cada byte contiene 8 bits. El primer byte es el encabezado, el cual es necesario para distinguir entre recolectas de datos diferentes. Por otro lado, los siguientes dos bytes se usan para la adquisición de dos señales digitales y 1 una señal analógica. Los bytes restantes se usan para una segunda señal analógica . Para mostrarlo de una manera menos compleja, se puede apreciar el siguiente esquema:
 
 0xF2 [0][D1][D2][A11][A10][A9][A8][A7]   [0][A6][A5][A4][A3][A2][A1][A0]   [0][D3][D4][B11][B10][B9][B8][B7]   [0][B6][B5][B4][B3][B2][B1][B0] 
 
