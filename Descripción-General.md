@@ -6,6 +6,8 @@ Cabe destacar, que no se optó por la obtención de la posición del acelerómet
 
 Se empleó como sensores digitales los switches del DemoQE para sellecionar opciones del mednu del juego, y también un fototransistor que se ustilizó para activar alguna acción especiales, en este caso permite activar dos pelotas.
 
+http://image.ibb.co/fQ4OxS/Capture.png
+
 La ejecución de este proyecto se puede descomponer en 4 etapas:
 1. Adquisición de señales
 2. Sistemas de acondicionamiento
